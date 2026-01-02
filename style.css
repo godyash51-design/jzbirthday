@@ -1,0 +1,26 @@
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  text-align:center;
+  background: linear-gradient(to right, pink, lavender);
+  color:white;
+}
+
+.page {
+  display:none;
+  min-height:100vh;
+  padding:50px;
+}
+
+.page.active {
+  display:block;
+}
+
+button {
+  padding:12px 25px;
+  border:none;
+  border-radius:20px;
+  background:#ff4f7b;
+  color:white;
+  font-size:16px;
+}
